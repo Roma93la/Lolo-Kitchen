@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lolo Kitchen | Gastronomie Africaine Moderne</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #d4af37; --dark: #0c0c0c; --white: #ffffff; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--dark); color: var(--white); line-height: 1.6; }
+        
+        /* Navigation */
+        header { padding: 30px 5%; display: flex; justify-content: space-between; align-items: center; position: fixed; width: 100%; z-index: 100; background: rgba(12,12,12,0.9); }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--gold); letter-spacing: 2px; }
+        nav a { color: var(--white); text-decoration: none; margin-left: 30px; font-size: 0.8rem; letter-spacing: 1px; transition: 0.3s; }
+        nav a:hover { color: var(--gold); }
+
+        /* Hero Section */
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80'); background-size: cover; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 10vw, 6rem); margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; color: #aaa; margin-bottom: 30px; letter-spacing: 3px; text-transform: uppercase; }
+
+        /* Menu Section */
+        .section { padding: 80px 10%; text-align: center; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--gold); margin-bottom: 50px; }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; text-align: left; }
+        .menu-item { border-bottom: 1px solid #333; padding-bottom: 15px; margin-bottom: 15px; }
+        .item-header { display: flex; justify-content: space-between; align-items: baseline; }
+        .item-name { font-weight: 600; font-size: 1.1rem; color: var(--gold); }
+        .item-price { font-family: 'Playfair Display', serif; }
+        .item-desc { font-size: 0.9rem; color: #888; margin-top: 5px; }
+
+        /* Footer */
+        footer { padding: 40px; text-align: center; border-top: 1px solid #222; color: #555; font-size: 0.8rem; }
+        .btn { padding: 15px 35px; border: 1px solid var(--gold); color: var(--gold); text-decoration: none; transition: 0.4s; text-transform: uppercase; letter-spacing: 2px; }
+        .btn:hover { background: var(--gold); color: black; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">LOLO KITCHEN</div>
+        <nav>
+            <a href="#menu">La Carte</a>
+            <a href="#about">Notre Histoire</a>
+            <a href="#contact">Réservations</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>L'Afrique Sublimée.</h1>
+        <p>Saveurs ancestrales • Dressage moderne</p>
+        <a href="#menu" class="btn">Découvrir la carte</a>
+    </section>
+
+    <section id="menu" class="section">
+        <h2 class="section-title">La Carte Signature</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Thieboudienne Royal</span>
+                    <span class="item-price">28€</span>
+                </div>
+                <p class="item-desc">Mérou farci à la persillade, riz rouge parfumé, légumes fondants au bissap séché.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Mafé d'Agneau Confit</span>
+                    <span class="item-price">24€</span>
+                </div>
+                <p class="item-desc">Souris d'agneau 7h, onctueuse sauce arachide et brisures de noix de cajou.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Ndole aux Gambas</span>
+                    <span class="item-price">26€</span>
+                </div>
+                <p class="item-desc">Feuilles de Ndole affinées, gambas grillées et bananes plantains frites.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Attiéké de l'Océan</span>
+                    <span class="item-price">25€</span>
+                </div>
+                <p class="item-desc">Filet de Capitaine braisé, semoule de manioc fermentée, vierge de tomates.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 LOLO KITCHEN - Abidjan / Paris. Tous droits réservés.
+    </footer>
+
+</body>
+</html>
